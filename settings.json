@@ -1,0 +1,31 @@
+{
+    "bots": {
+        "main": {
+            "welcome_message": {
+                "text": "Hello {name}, welcome to the group! 🎊",
+                "buttons": [
+                    {
+                        "text": "Support",
+                        "url": "https://t.me/your_support_link"
+                    }
+                ],
+                "image_path": "welcome_image.jpg"
+            },
+            "farewell_message": {
+                "text": "Goodbye {name}, we are sorry to see you leave. 😢",
+                "buttons": [
+                    {
+                        "text": "Rejoin",
+                        "url": "https://t.me/your_group_link"
+                    }
+                ],
+                "image_path": "farewell_image.jpg"
+            },
+            "daily_message": {
+                "text": "Hey {name}, it's been a while! Check out our updates. 🔥",
+                "buttons": [],
+                "image_path": ""
+            }
+        }
+    }
+}
